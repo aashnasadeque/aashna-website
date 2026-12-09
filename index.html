@@ -3,43 +3,46 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#080a12" />
-    <meta name="description" content="Aashna Sadeque is a computer science and statistics student passionate about software, innovation, and how technology can help people." />
+    <meta name="theme-color" content="#0A0709" />
+    <meta name="description" content="Aashna Sadeque is a software developer and Computer Science + Statistics student in Victoria, BC, building technology that keeps the human in the loop." />
     <link rel="canonical" href="https://aashnasadeque.com/" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://aashnasadeque.com/" />
-    <meta property="og:title" content="Aashna Sadeque | Software, innovation, and people" />
-    <meta property="og:description" content="Computer science and statistics student passionate about software, innovation, and how technology can help people." />
+    <meta property="og:title" content="Aashna Sadeque | Keep the human in the loop" />
+    <meta property="og:description" content="Software developer and Computer Science + Statistics student in Victoria, BC." />
     <meta property="og:image" content="https://aashnasadeque.com/social-preview.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Aashna Sadeque. Ambitious ideas. Human connection." />
+    <meta property="og:image:alt" content="Aashna Sadeque in front of a large red letter A. Keep the human in the loop." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Aashna Sadeque | Software, innovation, and people" />
-    <meta name="twitter:description" content="Computer science and statistics student passionate about software, innovation, and how technology can help people." />
+    <meta name="twitter:title" content="Aashna Sadeque | Keep the human in the loop" />
+    <meta name="twitter:description" content="Software developer and Computer Science + Statistics student in Victoria, BC." />
     <meta name="twitter:image" content="https://aashnasadeque.com/social-preview.png" />
-    <title>Aashna Sadeque | Software, innovation, and people</title>
+    <title>Aashna Sadeque | Keep the human in the loop</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="preload" as="image" href="/images/aashna-hero.webp" />
   </head>
   <body>
-    <section class="colour-gate" id="colour-gate" aria-labelledby="colour-question">
+    <!-- The unlock: a question before the site opens. The answer isn't stored or used to theme anything. -->
+    <section class="colour-gate" id="colour-gate" aria-labelledby="gate-question">
       <div class="colour-prompt">
-        <p id="colour-question"><span id="typed-question"></span><span class="typing-cursor" aria-hidden="true"></span></p>
-        <form id="colour-form" hidden>
-          <label for="favourite-colour">Type a colour</label>
+        <p id="gate-question"><span id="typed-question"></span><span class="typing-cursor" aria-hidden="true"></span></p>
+        <form id="gate-form" hidden>
+          <label for="gate-answer">Type your answer to unlock</label>
           <div class="colour-input-row">
-            <input id="favourite-colour" name="colour" type="text" autocomplete="off" maxlength="32" placeholder="pink, blue, #c8a2c8..." required />
+            <input id="gate-answer" name="answer" type="text" autocomplete="off" maxlength="80" placeholder="type anything..." required />
             <button type="submit" aria-label="Continue">ENTER ↗</button>
           </div>
-          <p class="colour-error" id="colour-error" aria-live="polite"></p>
+          <p class="colour-error" id="gate-error" aria-live="polite"></p>
         </form>
       </div>
-      <span class="colour-gate-name">AASHNA SADEQUE</span>
+      <span class="colour-gate-name">A · BRAND FILE · 2026</span>
     </section>
+
     <div class="opening" id="opening" hidden>
-      <div class="opening-top"><span>AASHNA SADEQUE</span><button type="button" id="skip-opening">SKIP INTRO ↗</button></div>
+      <div class="opening-top"><span>AASHNA SADEQUE</span><button type="button" id="skip-opening">SCROLL OR CLICK TO SKIP ↓</button></div>
       <div class="opening-smile" aria-hidden="true">
         <div class="smile-stage">
           <div class="opening-hi"><span class="hi-h">h</span><span class="hi-i">i</span></div>
@@ -52,73 +55,150 @@
           </svg>
         </div>
       </div>
-      <div class="opening-center" aria-label="Aashna Sadeque">
-        <div class="opening-line"><span>Aashna</span></div>
-        <div class="opening-line"><span>Sadeque<span class="opening-period">.</span></span></div>
-        <p>SOFTWARE · INNOVATION · PEOPLE</p>
-      </div>
-      <div class="opening-bottom"><span>DEVELOPER · MAKER · COMMUNITY BUILDER</span><span class="opening-scroll">SCROLL TO CONTINUE ↓</span><span>VICTORIA, BC</span></div>
     </div>
+
     <div id="app">
-      <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-      <header class="site-header">
-          <a class="logo" href="#top" aria-label="Aashna Sadeque, back to top">AASHNA SADEQUE</a><span class="mini-smile header-smile" aria-hidden="true"><i></i><i></i><b></b></span>
-        <nav aria-label="Main navigation">
-          <a href="#about">About</a>
-          <a href="#work">Work</a>
-          <a href="#experience">Experience</a>
-          <a href="#beyond">Beyond code</a>
+      <a class="skip-link" href="#about">Skip to content</a>
+
+      <!-- Fixed brand-file frame: corner labels, navigation, theme, screen counter -->
+      <header class="frame label" id="frame">
+        <a class="tl" href="#top" aria-label="Back to top"><b aria-hidden="true">A</b>Brand file · 2026</a>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#beyond">Beyond code</a><a href="#contact">Contact</a><a href="./Aashna_Sadeque_Resume.pdf" target="_blank" rel="noopener">Résumé ↗</a>
         </nav>
-        <div class="site-header-actions">
-          <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to light mode">☀</button>
-          <a class="header-contact" href="mailto:aashnasadeque4@gmail.com">LET'S TALK <span aria-hidden="true">↗</span></a>
-        </div>
+        <button class="tr theme-btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode">☾ Dark</button>
+        <span class="bl" aria-hidden="true">Software · Innovation · People</span>
+        <span class="br" id="counter" aria-hidden="true">00 / 09</span>
       </header>
 
       <main>
-        <section class="hero" id="top" aria-labelledby="hero-title">
+        <!-- 00 · HERO -->
+        <section class="screen" id="top" aria-labelledby="hero-title">
+          <div class="stage">
+            <div class="mono-A" aria-hidden="true">A</div>
+            <img class="portrait" src="/images/aashna-hero.webp" width="894" height="2008" alt="Aashna Sadeque in a white fur hat and black outfit, holding a black handbag" fetchpriority="high" />
+          </div>
           <div class="hero-copy">
-            <h1 id="hero-title">Ambitious ideas.<br /><em>Human connection.</em></h1>
-            <p class="hero-description">I'm passionate about software and innovation, and excited to explore how technology can help people.</p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↗</span></a>
-              <a class="text-link" href="./Aashna_Sadeque_Resume.pdf" target="_blank" rel="noopener">View resume <span aria-hidden="true">↗</span></a>
-            </div>
+            <h1 id="hero-title"><span class="ln"><span>Keep the human</span></span><span class="ln"><span>in the loop.</span></span></h1>
+            <p class="label">Aashna Sadeque · Software developer · Victoria, BC</p>
           </div>
-          <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line" aria-hidden="true"></span><a class="replay-intro" href="./?intro=1">REPLAY INTRO ↗</a><span>VICTORIA, BC · CANADA</span></div>
         </section>
 
-        <section class="about-section section-wrap" id="about" aria-labelledby="about-title">
-          <div class="section-kicker"><span>01</span> / A LITTLE ABOUT ME <span class="mini-smile" aria-hidden="true"><i></i><i></i><b></b></span></div>
-          <div class="about-layout">
+        <!-- 01 · TRIPTYCH → WORDMARK -->
+        <section class="screen" id="tri" aria-hidden="true">
+          <div class="panel p1"><span>A</span><small class="label">01 · Code</small></div>
+          <div class="panel p2"><span>A</span><small class="label">02 · Data</small></div>
+          <div class="panel p3"><span>A</span><small class="label">03 · People</small></div>
+          <div class="fill light"></div>
+          <div class="fill dark"></div>
+          <div class="word-wrap"><div class="word">Human.<div class="sel"><i></i><i></i><em>1 / 6</em></div></div></div>
+        </section>
+
+        <!-- 02 · ABOUT -->
+        <section class="screen" id="about" aria-labelledby="about-title">
+          <div>
+            <p class="label">01 / A little about me</p>
             <h2 id="about-title">Builder at heart.<br /><span>Always moving.</span></h2>
-            <div class="about-copy"><p>I'm studying Computer Science and Statistics (Data Science) at the University of Victoria. I like work that connects careful analysis with a useful, memorable experience.</p><p>I'm exploring AI and how it can help people. Lately I've been getting into hardware, too: building a Raspberry Pi fashion cyberdeck has made learning by experimenting especially fun.</p><p>Outside of code, I teach group fitness, cook and bake, travel whenever I can, and love learning about different cultures. Fashion is another creative thread that runs through what I make.</p><div class="about-tags"><span>DATA SCIENCE</span><span>AI</span><span>CREATIVE TECH</span><span>HARDWARE</span><span>FITNESS</span><span>FASHION</span></div></div>
           </div>
-          <div class="about-links-art" aria-hidden="true"><span></span><span></span></div>
-        </section>
-
-        <section class="work-section" id="work" aria-labelledby="work-title">
-          <div class="section-wrap">
-            <div class="section-kicker"><span>02</span> / SELECTED WORK <span class="mini-smile" aria-hidden="true"><i></i><i></i><b></b></span></div>
-            <div class="section-heading"><h2 id="work-title">Things I've <em>made.</em></h2><p>A collection of experiments, applications, and questions worth exploring.</p></div>
-            <p class="work-hint">Hover over a project to see the story. Tap “More details” on touch screens.</p>
-            <div class="project-grid">
-              <article class="project-card featured"><div class="project-art art-funnel"><div class="funnel-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="art-caption">VISITOR → CONVERSION</span></div><div class="project-meta"><span>01 / DATA ENGINEERING + ML</span><span>2026</span></div><h3>Lead Funnel Warehouse</h3><p>A complete analytics pipeline that turns raw sessions into useful business insight.</p><div class="tech-list">PYTHON <span>·</span> DUCKDB <span>·</span> SQL <span>·</span> SCIKIT LEARN</div><button class="project-toggle" aria-expanded="false" aria-controls="detail-funnel">More details <span aria-hidden="true">+</span></button><div class="project-detail" id="detail-funnel"><div><p>I built a reproducible pipeline that cleans session data into staging tables, dimensions, facts, and marts. Then I wrote business focused SQL analyses for conversion across traffic source, device, visitor, and time. Logistic regression and random forest models helped explore what predicts conversion.</p><a href="https://github.com/aashnasadeque/lead-funnel-warehouse" target="_blank" rel="noopener noreferrer">Explore the code <span aria-hidden="true">↗</span></a></div></div></article>
-              <article class="project-card"><div class="project-art art-arena"><div class="heat-map" aria-hidden="true"></div><span class="art-caption">SPATIAL SIGNAL / 02</span></div><div class="project-meta"><span>02 / SPATIAL ANALYTICS</span><span>AWARD WINNER</span></div><h3>Arena Pulse</h3><p>Interactive heatmaps that reveal crowd activity and engagement.</p><div class="tech-list">VISUALIZATION <span>·</span> ANALYTICS <span>·</span> HACKATHON</div><button class="project-toggle" aria-expanded="false" aria-controls="detail-arena">More details <span aria-hidden="true">+</span></button><div class="project-detail" id="detail-arena"><div><p>Built with a teammate under a hackathon deadline, Arena Pulse turns spatial activity data into an interactive map of busy areas and behavioural patterns. It placed second at Victoria Tech Night and was selected for further development as paid contract work.</p></div></div></article>
-              <article class="project-card"><div class="project-art art-cyberdeck"><div class="device"><div class="device-screen"><span>WARDROBE_OS</span><div class="shirt">✳</div><small>OUTFIT 04 / READY</small></div></div><span class="art-caption">PHYSICAL COMPUTING / 03</span></div><div class="project-meta"><span>03 / HARDWARE + PRODUCT</span><span>IN PROGRESS</span></div><h3>Fashion Cyberdeck</h3><p>A portable Raspberry Pi outfit generator for the clothes I actually own.</p><div class="tech-list">RASPBERRY PI <span>·</span> PYTHON <span>·</span> UI DESIGN</div><button class="project-toggle" aria-expanded="false" aria-controls="detail-cyberdeck">More details <span aria-hidden="true">+</span></button><div class="project-detail" id="detail-cyberdeck"><div><p>This project brings together my love of fashion and my new interest in hardware. A wardrobe database stores photos and garment details; the touchscreen interface supports uploading, tagging, finding pieces, and generating compatible outfits. I'm building the recommendation logic and device integration as I learn.</p></div></div></article>
-              <article class="project-card"><div class="project-art art-research"><div class="research-number">33,596<span>PULL REQUESTS ANALYZED</span></div><div class="research-line"></div><span class="art-caption">RESEARCH / 04</span></div><div class="project-meta"><span>04 / RESEARCH + AI</span><span>2026</span></div><h3>AI Coding Agent Analysis</h3><p>Research into how familiarity affects acceptance of AI generated pull requests.</p><div class="tech-list">PYTHON <span>·</span> REGRESSION <span>·</span> RESEARCH</div><button class="project-toggle" aria-expanded="false" aria-controls="detail-research">More details <span aria-hidden="true">+</span></button><div class="project-detail" id="detail-research"><div><p>Our study examined 33,596 AI generated pull requests across 2,807 GitHub repositories. I developed and debugged analysis scripts, corrected preprocessing, tested sensitivity across activity thresholds, and helped interpret logistic regression models. Prior merge success was associated with roughly four times greater odds of a subsequent merge.</p></div></div></article>
-              <article class="project-card"><div class="project-art art-fintech"><div class="brief-mock"><span>THE DAILY BRIEF / FINTECH</span><strong>Markets.<br>Payments.<br>What's next.</strong><small>ISSUE 001 ↗</small></div><span class="art-caption">PRODUCT / 05</span></div><div class="project-meta"><span>05 / FULL STACK + AI</span><span>FULL STACK PROJECT</span></div><h3>Fintech Daily Brief</h3><p>A daily read on fintech news, organized into the stories that matter.</p><div class="tech-list">NEXT.JS <span>·</span> CONTENT PIPELINE <span>·</span> OPENAI API</div><button class="project-toggle" aria-expanded="false" aria-controls="detail-fintech">More details <span aria-hidden="true">+</span></button><div class="project-detail" id="detail-fintech"><div><p>I built a web app that classifies fintech articles into markets, regulation, payments, crypto, and fraud. Its modular pipeline supports AI summaries, schema validation, source attribution, dated archives, and scheduled generation through GitHub Actions.</p><div class="detail-links"><a href="https://github.com/aashnasadeque/my-daily-fintech-blog" target="_blank" rel="noopener noreferrer">Explore the code ↗</a></div></div></div></article>
-              <article class="project-card"><div class="project-art art-whisk"><div class="whisk-mark" aria-hidden="true"><span>Tiny</span><strong>Whisk</strong><i></i></div><span class="art-caption">CREATIVE BUSINESS / 06</span></div><div class="project-meta"><span>06 / BAKING + DESIGN</span><span>VICTORIA, BC</span></div><h3>Tiny Whisk Co.</h3><p>My custom cake business, where baking and visual storytelling meet.</p><div class="tech-list">BAKING <span>·</span> BRANDING <span>·</span> WEB DESIGN</div><button class="project-toggle" aria-expanded="false" aria-controls="detail-whisk">More details <span aria-hidden="true">+</span></button><div class="project-detail" id="detail-whisk"><div><p>I make custom cakes for celebrations in Victoria. Every cake starts with someone's idea and becomes something personal through flavour, colour, and design. It's a creative outlet that lets me build with my hands and connect with people outside of tech.</p><div class="detail-links"><a href="https://www.tinywhisk.co/" target="_blank" rel="noopener noreferrer">Visit Tiny Whisk ↗</a><a href="https://www.instagram.com/tinywhiskco/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div></div></div></article>
-            </div>
-            <div class="more-work"><h3>And a little more...</h3><div class="more-work-list"><details><summary><span>Shift Voice Assistant</span><b>Hackathon winner <i aria-hidden="true">+</i></b></summary><p>Built a voice command assistant for browser controls at Shift’s internal hackathon. I integrated Deepgram for speech recognition, added button and voice activation, and designed command recognition to handle different accents and ways of speaking.</p></details><details><summary><span>Medical Clinic System</span><b>Python + PyQt6 <i aria-hidden="true">+</i></b></summary><p>Developed a clinic management app with a PyQt6 interface and MVC architecture. It stores patient records using JSON and data access objects, with unit and integration tests to check functionality and data consistency.</p></details><details><summary><span>Conversion ML Pipeline</span><b>In progress <i aria-hidden="true">+</i></b></summary><p>An ongoing exploration of conversion modelling with machine learning. Follow the repository as it develops. <a href="https://github.com/aashnasadeque/conversion-ml-pipeline" target="_blank" rel="noopener noreferrer">View the repository ↗</a></p></details></div></div>
+          <div class="lines">
+            <p class="line">The code.<small>Computer Science + Statistics (Data Science) at the University of Victoria. I like work that connects careful analysis with a useful, memorable experience.</small></p>
+            <p class="line">The questions.<small>Exploring AI and how it can help people.</small></p>
+            <p class="line">The hardware.<small>Building a Raspberry Pi fashion cyberdeck, where learning by experimenting is the fun part.</small></p>
+            <p class="line">The wins.<small>2nd place at Victoria Tech Night (Arena Pulse) · Winner, Shift's internal hackathon.</small></p>
+            <p class="line">The people.<small>Hackathons, volunteering at VIBE, teaching group fitness, baking, travel, cultures and fashion.</small></p>
           </div>
         </section>
 
-        <section class="experience-section section-wrap" id="experience" aria-labelledby="experience-title"><div class="section-kicker"><span>03</span> / EXPERIENCE <span class="mini-smile" aria-hidden="true"><i></i><i></i><b></b></span></div><div class="experience-layout"><h2 id="experience-title">The path<br /><em>so far.</em></h2><div class="timeline"><div class="timeline-item"><div><span class="timeline-date">SEP 2025 TO APR 2026</span><h3>Software Developer in Test</h3><p>Redbrick</p></div><p>Built and maintained Playwright and C# test suites, investigated defects, and worked with developers to improve product reliability.</p></div><div class="timeline-item"><div><span class="timeline-date">SEP 2022 TO PRESENT</span><h3>Computer Science + Statistics</h3><p>University of Victoria</p></div><p>Studying data science while exploring software, statistics, research, and design through projects and hackathons.</p></div><div class="timeline-item"><div><span class="timeline-date">SEP 2022 TO PRESENT</span><h3>Group Fitness Instructor</h3><p>CARSA, UVic</p></div><p>Leading welcoming, energetic classes and translating a plan into an experience that works for real people.</p></div></div></div><div class="experience-stack" aria-hidden="true"><span>01</span><span>02</span><span>03</span></div></section>
+        <!-- 03 · EXPERIENCE -->
+        <section class="screen" id="experience" aria-labelledby="experience-title">
+          <div class="band b1"><h2 id="experience-title">The path so far.</h2><p></p><span class="label">02 / Experience</span></div>
+          <div class="band b2"><h3>Firmware Engineer</h3><p>Schneider Electric — embedded firmware for advanced power-metering devices.</p><span class="label">Co-op</span></div>
+          <div class="band b3"><h3>Software Developer in Test</h3><p>Redbrick — built and maintained Playwright and C# test suites, investigated defects, and worked with developers to improve product reliability.</p><span class="label">Sep 2025 —<br />Apr 2026</span></div>
+          <div class="band b1"><h3>Computer Science + Statistics</h3><p>University of Victoria — data science, software, research and design, through projects and hackathons.</p><span class="label">Sep 2022 —<br />Present</span></div>
+          <div class="band b4"><h3>Group Fitness Instructor</h3><p>CARSA, UVic — welcoming, energetic classes that turn a plan into an experience that works for real people.</p><span class="label">Sep 2022 —<br />Present</span></div>
+        </section>
 
-        <section class="beyond-section" id="beyond" aria-labelledby="beyond-title"><div class="section-wrap"><div class="section-kicker"><span>04</span> / BEYOND CODE <span class="mini-smile" aria-hidden="true"><i></i><i></i><b></b></span></div><div class="section-heading"><h2 id="beyond-title">More than <em>one thing.</em></h2><p>Click a card to get to know another side of me.</p></div><div class="beyond-grid"><details class="beyond-card"><summary><span>Move</span><small>FITNESS + COMMUNITY</small></summary><p>I love being active and teach group fitness at UVic. Designing a class is a lot like building a product: meet people where they are, bring good energy, and help everyone feel they belong.</p></details><details class="beyond-card"><summary><span>Create</span><small>COOKING + CAKES</small></summary><p>I love to cook and bake. Through <a href="https://www.tinywhisk.co/" target="_blank" rel="noopener noreferrer">Tiny Whisk Co. ↗</a>, I make custom cakes that bring together flavour, colour, and a little bit of joy.</p></details><details class="beyond-card"><summary><span>Advocate</span><small>WOMEN IN TECH</small></summary><p>I'm part of WEST's business team and coordinate its social media, where I helped grow engagement by more than 300%. I'm passionate about women in engineering, science, and technology and always looking for the next initiative to support.</p></details><details class="beyond-card"><summary><span>Explore</span><small>FASHION + CULTURES</small></summary><p>Travel and learning about different cultures keep my perspective moving. Fashion gives me another creative outlet, and now inspires the hardware project I'm building.</p></details></div></div></section>
+        <!-- 04 · WALL -->
+        <section class="screen" id="wall" aria-hidden="true">
+          <div class="row">CODE CODE CODE CODE CODE CODE</div>
+          <div class="row ghost">DATA DATA DATA DATA DATA DATA</div>
+          <div class="row">PEOPLE PEOPLE PEOPLE PEOPLE</div>
+          <div class="row ghost">BUILD BUILD BUILD BUILD BUILD</div>
+        </section>
 
-        <section class="contact-section" id="contact"><div class="section-wrap"><div class="section-kicker"><span>05</span> / SAY HELLO <span class="mini-smile" aria-hidden="true"><i></i><i></i><b></b></span></div><p>HAVE AN IDEA? LET'S MAKE IT REAL.</p><h2>Let's build<br /><em>something good.</em></h2><div class="contact-knot" aria-hidden="true"><span></span><span></span><span></span></div><a class="contact-link" href="mailto:aashnasadeque4@gmail.com">aashnasadeque4@gmail.com <span aria-hidden="true">↗</span></a><div class="contact-socials" aria-label="Social profiles"><a href="https://ca.linkedin.com/in/aashna-sadeque-345a6a155" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/aashnasadeque" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div><div class="footer-row"><span>© <span id="year">2026</span> AASHNA SADEQUE</span><div><a href="https://ca.linkedin.com/in/aashna-sadeque-345a6a155" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><a href="https://github.com/aashnasadeque" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="https://www.tinywhisk.co/" target="_blank" rel="noopener noreferrer">TINY WHISK ↗</a><a href="mailto:aashnasadeque4@gmail.com">EMAIL ↗</a><a href="./Aashna_Sadeque_Resume.pdf" target="_blank" rel="noopener">RESUME ↗</a></div><a href="#top">BACK TO TOP ↑</a></div></div></section>
+        <!-- 05 · WORK -->
+        <section class="screen work" id="work" aria-labelledby="work-1">
+          <div class="card" aria-hidden="true">
+            <div class="bars"><i style="--h:28%"></i><i style="--h:52%"></i><i style="--h:39%"></i><i style="--h:72%"></i><i style="--h:58%"></i><i style="--h:85%"></i><i style="--h:67%"></i><i style="--h:95%"></i></div>
+            <span class="label">Visitor → Conversion</span>
+          </div>
+          <p class="cap l">Raw sessions in.</p>
+          <p class="cap r">Business insight out.</p>
+          <div class="work-title">
+            <p class="label">03 / Selected work · 01 · <a href="https://github.com/aashnasadeque/lead-funnel-warehouse" target="_blank" rel="noopener noreferrer">Code ↗</a></p>
+            <h2 id="work-1">Lead Funnel Warehouse</h2>
+            <p class="work-desc">A Python, DuckDB and SQL pipeline that turns raw sessions into a star-schema warehouse, with logistic-regression and random-forest models exploring what predicts conversion.</p>
+          </div>
+        </section>
+
+        <section class="screen work" id="work2" aria-labelledby="work-2">
+          <div class="card" aria-hidden="true">
+            <div class="brief"><span class="label">Daily brief · 6:00 PST</span><b>Markets &amp; Macro</b><i></i><i class="s"></i><i class="h"></i><b>Payments &amp; Banking</b><i></i><i class="s"></i><i class="h"></i><b>Regulation</b><i></i><i class="s"></i></div>
+            <span class="label">Auto-generated · every morning</span>
+          </div>
+          <p class="cap l">Fintech news in.</p>
+          <p class="cap r">A daily brief out.</p>
+          <div class="work-title">
+            <p class="label">03 / Selected work · 02 · <a href="https://my-daily-fintech-blog.vercel.app" target="_blank" rel="noopener noreferrer">Live ↗</a> · <a href="https://github.com/aashnasadeque/my-daily-fintech-blog" target="_blank" rel="noopener noreferrer">Code ↗</a></p>
+            <h2 id="work-2">Fintech Daily Brief</h2>
+            <p class="work-desc">A Next.js app that classifies fintech news and uses the OpenAI API to write a daily brief, then commits and deploys it on its own through scheduled GitHub Actions.</p>
+          </div>
+        </section>
+
+        <!-- 06 · PROJECT INDEX -->
+        <section class="screen" id="index" aria-labelledby="index-title">
+          <h2 class="label k" id="index-title">03 / Everything else I've built</h2>
+          <div class="proj"><h3>Arena Pulse</h3><p>Interactive heatmaps of crowd activity and engagement, built with a teammate under a hackathon deadline — now being built into the Victoria Royals' ordering app.</p><span class="label win">2nd · Victoria Tech Night</span></div>
+          <div class="proj"><h3>AI Coding Agent Analysis</h3><p>Research on 33,596 AI-generated pull requests across 2,807 repositories: prior merge success meant roughly four times the odds of the next merge.</p><span class="label">Research · Python</span></div>
+          <div class="proj"><h3>Shift Voice Assistant</h3><p>"Hey Shift" — voice control for the browser with Deepgram speech recognition, built to understand different accents.</p><span class="label win">Winner · Shift hackathon</span></div>
+          <div class="proj"><h3><a href="https://github.com/aashnasadeque/healthcare-hackathon" target="_blank" rel="noopener noreferrer">BC Care Navigator ↗</a></h3><p>Describe your symptoms in plain language and get one clear answer on where to go for care in BC.</p><span class="label">UVic Healthcare AI Hackathon</span></div>
+          <div class="proj"><h3>Fashion Cyberdeck</h3><p>A Raspberry Pi 5 outfit generator for the clothes I actually own: wardrobe database, touchscreen interface and outfit logic.</p><span class="label">Hardware · in progress</span></div>
+          <div class="proj"><h3><a href="https://github.com/aashnasadeque/conversion-ml-pipeline" target="_blank" rel="noopener noreferrer">Conversion ML Pipeline ↗</a></h3><p>An ongoing exploration of conversion modelling with machine learning.</p><span class="label">In progress</span></div>
+          <div class="proj"><h3>Algorithm Sorting Optimization</h3><p>Benchmarks six sorting algorithms to connect Big-O theory with real runtimes.</p><span class="label">Python</span></div>
+          <div class="proj"><h3><a href="https://www.tinywhisk.co/" target="_blank" rel="noopener noreferrer">Tiny Whisk Co. ↗</a></h3><p>My custom cake business in Victoria, where baking and visual storytelling meet.</p><span class="label">Baking · Branding · Web</span></div>
+        </section>
+
+        <!-- 07 · BEYOND CODE -->
+        <section class="screen" id="beyond" aria-labelledby="beyond-title">
+          <div class="beyond-head">
+            <p class="label">04 / Beyond code</p>
+            <h2 id="beyond-title">More than <span>one thing.</span></h2>
+          </div>
+          <div class="beyond-grid">
+            <div class="b-col"><h3>Move</h3><p class="label">Fitness + community</p><p>I teach group fitness at UVic. Designing a class is a lot like building a product: meet people where they are, bring good energy, and help everyone feel they belong.</p></div>
+            <div class="b-col"><h3>Create</h3><p class="label">Cooking + cakes</p><p>I love to cook and bake. Through <a href="https://www.tinywhisk.co/" target="_blank" rel="noopener noreferrer">Tiny Whisk Co. ↗</a> I make custom cakes that bring together flavour, colour and a little bit of joy.</p></div>
+            <div class="b-col"><h3>Advocate</h3><p class="label">Women in tech</p><p>On WEST's business team I run social media and helped grow engagement by more than 300%. I'm also part of WECS, UVic Formula Racing and iWIST.</p></div>
+            <div class="b-col"><h3>Explore</h3><p class="label">Fashion + cultures</p><p>Travel and learning about different cultures keep my perspective moving. Fashion is another creative outlet — and the spark for the hardware I'm building.</p></div>
+          </div>
+        </section>
+
+        <!-- 08 · STATEMENT → SIGN-OFF -->
+        <section class="screen" id="contact" aria-labelledby="contact-title">
+          <div class="final">
+            <p class="label">05 / Say hello · Have an idea? Let's make it real.</p>
+            <h2 class="mask" id="contact-title"><span class="big">AASHNA</span></h2>
+            <a class="email" href="mailto:aashnasadeque4@gmail.com">aashnasadeque4@gmail.com ↗</a>
+            <p class="links label">
+              <a href="https://ca.linkedin.com/in/aashna-sadeque-345a6a155" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a href="https://github.com/aashnasadeque" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a href="https://www.tinywhisk.co/" target="_blank" rel="noopener noreferrer">Tiny Whisk ↗</a>
+              <a href="./Aashna_Sadeque_Resume.pdf" target="_blank" rel="noopener">Résumé ↗</a>
+            </p>
+            <p class="foot label">© <span id="year">2026</span> Aashna Sadeque · <a href="./?intro=1">Replay intro ↗</a> · <a href="#top">Back to top ↑</a></p>
+          </div>
+          <div class="redline" aria-hidden="true"></div>
+          <div class="fill statement"><p>Taste can't be prompted.</p></div>
+        </section>
       </main>
     </div>
     <script type="module" src="/src/main.js"></script>
