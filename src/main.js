@@ -154,10 +154,9 @@ const reveal = (targets, trigger) => gsap.from(targets, {
 function heroAndStory(pinContent) {
   gsap.set('.mono-A', { xPercent: -50, transformOrigin: '73.5% 68.6%' }); // zoom point sits inside the A's thick right stroke
 
-  // Intro: the A swings in, then each headline line rises out of a mask. The photo stays still.
+  // Intro: the A and the photo are already in place; only the headline lines rise out of a mask.
   const intro = gsap.timeline({ paused: true })
-    .from('.mono-A', { rotationY: -38, transformPerspective: 1400, opacity: 0, duration: 1.1, ease: 'power3.out' })
-    .from('.hero-copy .ln > span', { yPercent: 110, duration: .8, stagger: .16, ease: 'power4.out' }, '-=.45')
+    .from('.hero-copy .ln > span', { yPercent: 110, duration: .8, stagger: .16, ease: 'power4.out' })
     .from('.hero-copy .label', { opacity: 0, y: 8, duration: .5 }, '-=.35');
   intro.delay(.15).play();
 
