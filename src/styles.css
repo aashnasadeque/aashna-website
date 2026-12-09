@@ -48,7 +48,7 @@ a { color: inherit; }
 .fill { position: absolute; inset: 0; }
 
 /* 00 · Hero — cream, a big red A, me in front */
-#top { background: var(--cream); color: var(--ink); }
+#top { background: var(--cream) url('/images/hero-wall.jpg') center / cover no-repeat; color: var(--ink); } /* her real wall, plates and mouldings painted out */
 .stage { position: absolute; left: 50%; bottom: 0; height: 100%; width: min(70vw, 900px); transform: translateX(-36%); }
 .mono-A { position: absolute; left: 50%; bottom: -1%; will-change: transform; font: 400 128vh/.8 var(--serif); color: var(--red); user-select: none; white-space: nowrap; }
 .portrait { position: absolute; left: 50%; bottom: 0; height: 72vh; width: auto; transform: translateX(-50%); }
